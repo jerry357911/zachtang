@@ -1,0 +1,6 @@
+private-data/
+node_modules/
+dist/
+.env*
+test-results/
+playwright-report/
